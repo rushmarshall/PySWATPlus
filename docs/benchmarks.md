@@ -1,16 +1,16 @@
-<!-- fingerprint:d2cb4a3ad83c26c587795ed26cdbce15 -->
+<!-- fingerprint:eb431afc2b982acc5315155018865cc1 -->
 # Calibration Algorithm Benchmarks
 
-*Last updated: 2026-11-30 09:50 UTC*
+*Last updated: 2026-12-01 09:53 UTC*
 
 Synthetic benchmark on the **Rosenbrock** test function f(x,y) = (1−x)² + 100·(y−x²)²  with random starting points.
 
 | Algorithm | Iterations | Best Objective | Convergence Rate |
 |-----------|-----------|----------------|------------------|
-| DDS | 500 | 5.305647e-01 | 99.97% |
-| PSO | 500 | 6.591688e-25 | 100.00% |
-| GLUE | 500 | 3.513804e-01 | 99.94% |
-| Sobol | 500 | 4.182268e-03 | 99.62% |
+| DDS | 500 | 1.904812e-02 | 100.00% |
+| PSO | 500 | 1.636787e-19 | 99.99% |
+| GLUE | 500 | 6.752906e-01 | 100.00% |
+| Sobol | 500 | 8.254160e-03 | 99.62% |
 
 ![Convergence plot](benchmark-convergence.png)
 
